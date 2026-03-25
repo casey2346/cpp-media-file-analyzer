@@ -1,0 +1,20 @@
+Scanned directory: ./sample_media
+
+Total files: 18
+Video files: 7
+Audio files: 4
+Image files: 5
+Other files: 2
+Total size: 842.60 MB
+
+Top files:
+1. interview_clip.mp4 [Video] - 210.40 MB
+2. trailer.mov [Video] - 185.20 MB
+3. podcast.wav [Audio] - 96.80 MB
+4. cover.jpg [Image] - 12.30 MB
+5. notes.txt [Other] - 1.20 KB
+6. episode.mp3 [Audio] - 55.40 MB
+7. screenshot.png [Image] - 4.80 MB
+8. teaser.webm [Video] - 88.10 MB
+9. archive.zip [Other] - 2.30 MB
+10. frame001.jpeg [Image] - 2.10 MB
